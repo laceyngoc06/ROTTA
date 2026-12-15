@@ -1,0 +1,6 @@
+{
+  "name": "Arcana Cổ Điển — Tarot Rider-Waite",
+  "description": "Ứng dụng xem bài Tarot phong cách cổ điển Rider-Waite-Smith với đầy đủ 78 lá bài, trải bài tương tác và luận giải chi tiết bằng tiếng Việt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
